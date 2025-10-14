@@ -29,7 +29,7 @@ export default function ModalAddItem({ onAddItem }) {
                     <DialogHeader>
                         <DialogTitle>Adicionando item</DialogTitle>
                         <DialogDescription>
-                            Utilize esse modal para adcionar um novo item a sua lista.
+                            Utilize esse modal para adicionar um novo item a sua lista.
                         </DialogDescription>
                     </DialogHeader>
                     <div className="grid gap-4">
@@ -49,7 +49,7 @@ export default function ModalAddItem({ onAddItem }) {
                         <Button type="submit" onClick={(e) => {
                             e.preventDefault()
                             onAddItem({ titulo, status })
-                        }}>Save changes</Button>
+                        }}>Criar</Button>
                     </DialogFooter>
                 </DialogContent>
             </form>

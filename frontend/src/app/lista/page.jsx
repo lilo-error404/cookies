@@ -1,6 +1,6 @@
-import Listagem from "@/components/blocks/Listagem"
-import CardItem from "@/components/ui/CardItem"
-import { apiServer } from "@/lib/api-server"
+import Listagem from "@/components/blocks/Listagem";
+import Atualizacao from "@/components/blocks/Atualizacao";
+import { apiServer } from "@/lib/api-server";
 
 export default async function Lista() {
 
